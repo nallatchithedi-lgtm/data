@@ -1,0 +1,29 @@
+{
+  "go_number": "G.O.(Ms). No. 527",
+  "department": "Home (Courts-IV) Department",
+  "date": "2024-09-19",
+  "date_display": "19.09.2024",
+  "tamil_calendar_date": "குரோதி வருடம், புரட்டாசி 3, திருவள்ளுவர் ஆண்டு 2055",
+  "order_type": "amendment",
+  "amends_go": "G.O.(Ms) No. 306",
+  "status": "superseded",
+  "superseded_by": "G.O.(Ms.) No. 276",
+  "abstract": "Law Officers - Supreme Court of India - Engagement of Senior Counsels to defend the cases on behalf of Government of Tamil Nadu in Supreme Court of India - Fresh panel of names of Senior Counsels Approved - Inclusion of name of Dr.S. Joseph Aristotle, Senior Counsel in the panel of Senior Counsels - Orders Issued.",
+  "references_read": [
+    "G.O.(Ms).No.306, Home (Courts IV) Department, dated 04.08.2021",
+    "Public Prosecutor, High Court of Madras, Chennai, Letter Roc.No.51/HMJ/2024, dated 08.07.2024",
+    "Advocate General of Tamil Nadu, High Court of Madras, Chennai, Letter Roc.No.636/AGRS/2024, dated 09.07.2024"
+  ],
+  "signatory": {
+    "name": "Dheeraj Kumar",
+    "designation": "Additional Chief Secretary to Government"
+  },
+  "additions": [
+    {
+      "sl_no": 31,
+      "name": "Dr. S. Joseph Aristotle",
+      "designation": "Senior Counsel, Supreme Court of India",
+      "address": "255, Supreme Enclave, Mayur Vihar, Phase-1, Delhi-110091"
+    }
+  ]
+}
